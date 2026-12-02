@@ -1,0 +1,17 @@
+{
+  "name": "korean-finance-plugin",
+  "owner": {
+    "name": "Vescape"
+  },
+  "metadata": {
+    "description": "한국 세무·회계 참고 플러그인 (finance-ai-skills 9개 스킬 어댑터)",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "korean-finance",
+      "source": "./plugins/korean-finance",
+      "description": "작은 법인 실무를 위한 세무·회계 참고 스킬 묶음. 원본 finance-ai-skills의 9개 스킬을 Cursor/Grok Bot에 맞게 얇게 적응시켰다. TaxDoctor MCP는 함께 쓰는 korean-tax-plugin에서 오고, 로컬 korean-law는 법제처 MCP로 바꾼다."
+    }
+  ]
+}
