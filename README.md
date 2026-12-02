@@ -10,17 +10,17 @@
 
 ## 들어 있는 스킬 (9개)
 
-| 스킬 | 역할 |
-|---|---|
-| 세법자문-회신 | 세법 쟁점을 원문으로 검토해 회신 형식으로 쓴다 |
-| 법령검토 | 노무·상법·민법 등의 적용법을 정하고 조문·해석을 확인한다 |
-| 회계기준검토 | K-IFRS·일반·중소 회계기준 자문(문단 번호) |
-| 부가세신고서검토 | 부가세 신고서 초안을 장부와 대조한다 |
-| 매입매출장검토 | 매입매출장 이상을 검토한다 |
-| 급여대장 및 원천세신고 | 원천세·급여 요율과 신고 절차(스크립트는 선택) |
-| 법인세-중소감면 | 조특법 제7조 감면 판정 참고(스크립트는 선택) |
-| 리스회계 | K-IFRS 1116 처리 순서(스크립트는 선택) |
-| 법인세-검토에이전트 | 2025·2026 세율 YAML과 분석적 검토 방법만. 계산 엔진은 넣지 않았다 |
+| 스킬 | 어댑터 폴더 | 역할 |
+|---|---|---|
+| 세법자문-회신 | `plugins/korean-finance/skills/tax-advisory-reply/` | 세법 쟁점을 원문으로 검토해 회신 형식으로 쓴다 |
+| 법령검토 | `plugins/korean-finance/skills/tax-law-review/` | 노무·상법·민법 등의 적용법을 정하고 조문·해석을 확인한다 |
+| 회계기준검토 | `plugins/korean-finance/skills/accounting-standards-review/` | K-IFRS·일반·중소 회계기준 자문(문단 번호) |
+| 부가세신고서검토 | `plugins/korean-finance/skills/vat-return-review/` | 부가세 신고서 초안을 장부와 대조한다 |
+| 매입매출장검토 | `plugins/korean-finance/skills/sales-purchase-ledger-review/` | 매입매출장 이상을 검토한다 |
+| 급여대장 및 원천세신고 | `plugins/korean-finance/skills/payroll-withholding-tax/` | 원천세·급여 요율과 신고 절차(스크립트는 선택) |
+| 법인세-중소감면 | `plugins/korean-finance/skills/corporate-tax-sme-reduction/` | 조특법 제7조 감면 판정 참고(스크립트는 선택) |
+| 리스회계 | `plugins/korean-finance/skills/lease-accounting/` | K-IFRS 1116 처리 순서(스크립트는 선택) |
+| 법인세-검토에이전트 | `plugins/korean-finance/skills/corporate-tax-review-agent/` | 2025·2026 세율 YAML과 분석적 검토 방법만. 계산 엔진은 넣지 않았다 |
 
 원본의 나머지 스킬(감사, 창업감면, 양도소득세 등)은 `upstream/`에만 있고 이 플러그인에는 없다.
 
@@ -62,8 +62,8 @@
 plugins/korean-finance/
   .cursor-plugin/plugin.json
   ADAPTER.md
-  skills/<9개 스킬>/SKILL.md     # 어댑터
-  skills/<9개 스킬>/references/upstream-SKILL.md  # 원본 SKILL (수정 없음)
+  skills/<ascii-name>/SKILL.md   # 어댑터. 폴더·name은 소문자 ASCII (위 표)
+  skills/<ascii-name>/references/upstream-SKILL.md  # 원본 SKILL (수정 없음)
 upstream/finance-ai-skills/      # 원본 통째 복사 (수정 없음)
 UPSTREAM.md
 LICENSE
