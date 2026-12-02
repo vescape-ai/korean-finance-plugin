@@ -12,17 +12,17 @@
 
 ## 플러그인에 넣은 9개
 
-| 어댑터 스킬 | 원본 경로 | 플러그인에 복사한 것(수정 없음) |
-|---|---|---|
-| 세법자문-회신 | `skills/세법자문-회신/` | references/, templates/, upstream-SKILL.md |
-| 법령검토 | `skills/법령검토/` | references/(분야 문서 포함), upstream-SKILL.md. 스크립트는 복사하지 않음(`LAW_OC`·네트워크) |
-| 회계기준검토 | `skills/회계기준검토/` | assets/, upstream-SKILL.md |
-| 부가세신고서검토 | `skills/부가세신고서검토/` | references/, rules/, scripts/, assets/, requirements.txt, upstream-SKILL.md |
-| 매입매출장검토 | `skills/매입매출장검토/` | rules/, scripts/, requirements.txt, upstream-SKILL.md |
-| 급여대장 및 원천세신고 | `skills/급여대장 및 원천세신고/` | references/, scripts/, 모듈/, requirements.txt, README, upstream-SKILL.md |
-| 법인세-중소감면 | `skills/법인세-중소감면/` | references/, scripts/, examples/, requirements.txt, README, upstream-SKILL.md |
-| 리스회계 | `skills/리스회계/` | reference/, scripts/, requirements.txt, upstream-SKILL.md |
-| 법인세-검토에이전트 | `skills/법인세-검토에이전트/` | 세율 YAML·분석 방법론만(`engine/ctax/wp/rates_*.yaml`, `rates_2025/`, `engine/ctax/ar/*.yaml`, references/, docs). 엔진 파이썬은 넣지 않음 |
+| 한글 이름 | 어댑터 | 원본 경로 | 플러그인에 복사한 것(수정 없음) |
+|---|---|---|---|
+| 세법자문-회신 | `plugins/korean-finance/skills/tax-advisory-reply/` | `skills/세법자문-회신/` | references/, templates/, upstream-SKILL.md |
+| 법령검토 | `plugins/korean-finance/skills/tax-law-review/` | `skills/법령검토/` | references/(분야 문서 포함), upstream-SKILL.md. 스크립트는 복사하지 않음(`LAW_OC`·네트워크) |
+| 회계기준검토 | `plugins/korean-finance/skills/accounting-standards-review/` | `skills/회계기준검토/` | assets/, upstream-SKILL.md |
+| 부가세신고서검토 | `plugins/korean-finance/skills/vat-return-review/` | `skills/부가세신고서검토/` | references/, rules/, scripts/, assets/, requirements.txt, upstream-SKILL.md |
+| 매입매출장검토 | `plugins/korean-finance/skills/sales-purchase-ledger-review/` | `skills/매입매출장검토/` | rules/, scripts/, requirements.txt, upstream-SKILL.md |
+| 급여대장 및 원천세신고 | `plugins/korean-finance/skills/payroll-withholding-tax/` | `skills/급여대장 및 원천세신고/` | references/, scripts/, 모듈/, requirements.txt, README, upstream-SKILL.md |
+| 법인세-중소감면 | `plugins/korean-finance/skills/corporate-tax-sme-reduction/` | `skills/법인세-중소감면/` | references/, scripts/, examples/, requirements.txt, README, upstream-SKILL.md |
+| 리스회계 | `plugins/korean-finance/skills/lease-accounting/` | `skills/리스회계/` | reference/, scripts/, requirements.txt, upstream-SKILL.md |
+| 법인세-검토에이전트 | `plugins/korean-finance/skills/corporate-tax-review-agent/` | `skills/법인세-검토에이전트/` | 세율 YAML·분석 방법론만(`engine/ctax/wp/rates_*.yaml`, `rates_2025/`, `engine/ctax/ar/*.yaml`, references/, docs). 엔진 파이썬은 넣지 않음 |
 
 어댑터 `SKILL.md`가 원본 설치 안내(가입, `LAW_OC`, 훅, gomdori)보다 우선한다.
 
@@ -49,7 +49,7 @@
 
 3. `upstream/SHA`와 이 문서의 기준 커밋을 새 SHA로 고친다. 날짜도 적는다.
 
-4. 위에 적힌 복사 대상이 바뀌었으면, 그 파일만 `plugins/korean-finance/skills/...`에 **수정 없이** 다시 복사한다. `references/upstream-SKILL.md`도 원본 `SKILL.md`로 교체한다. 어댑터 `SKILL.md`는 덮어쓰지 않는다.
+4. 위에 적힌 복사 대상이 바뀌었으면, 그 파일만 표의 **어댑터** 경로(`plugins/korean-finance/skills/<슬러그>/`)에 **수정 없이** 다시 복사한다. 원본 폴더 이름(한글)으로 어댑터 폴더를 만들지 않는다. `references/upstream-SKILL.md`도 원본 `SKILL.md`로 교체한다. 어댑터 `SKILL.md`는 덮어쓰지 않는다.
 
 5. 원본 스킬이 규칙·요율·도구 안내를 바꿨으면 차이를 읽고 어댑터에 필요한 부분만 손으로 반영한다. 요율 YAML은 내용을 고치지 말고, 어댑터에 주의(미확인 항목, 주석과 표의 불일치 등)만 적는다.
 
