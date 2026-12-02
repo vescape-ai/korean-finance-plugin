@@ -36,7 +36,7 @@
 
    이미 `korean-tax-plugin`을 같은 방식으로 가져온 마켓플레이스가 있으면, 그 마켓에 **Add plugins from a repository**로 이 저장소를 추가하는 편이 낫다. Teams 플랜은 가져오는 팀 마켓플레이스가 1개다.
 4. 비공개로만 보이거나 GitHub 접근을 요청하면 **Cursor GitHub App**에 이 저장소 권한을 허용한다. (이 저장소는 공개로 두는 것이 기본이다.)
-5. 파싱된 플러그인 `korean-finance`(표시 이름: 세무·회계 참고)를 확인하고 추가한다.
+5. 파싱된 플러그인 `korean-finance`(표시 이름: 한국 세무·회계)를 확인하고 추가한다.
 6. **Marketplace access**를 정한 뒤 저장한다. Cursor **Customize**에서 설치한다.
 7. **korean-tax-plugin도 설치**한다. 없으면 세법 조문·예규 도구가 없다.
 

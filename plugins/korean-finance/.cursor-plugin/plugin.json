@@ -1,12 +1,21 @@
 {
   "name": "korean-finance",
-  "displayName": "세무·회계 참고 (finance-ai-skills)",
+  "displayName": "한국 세무·회계",
   "version": "0.1.0",
-  "description": "한국 세무·회계 참고 스킬 9개(세법 회신, 법령·회계기준 검토, 부가세·원천세·중소감면, 리스, 법인세 세율 참고). 실무 참고용이며 세무·회계 자문이 아니다. TaxDoctor는 korean-tax-plugin을 쓴다.",
+  "description": "작은 법인 실무용 한국 세무·회계 스킬 9개. 세법 쟁점 회신, 법령·회계기준 검토, 부가세 신고서·매입매출장 검토, 급여대장·원천세, 중소기업 특별세액감면, 리스회계, 법인세 세율 참고.",
   "author": {
     "name": "Vescape"
   },
   "license": "MIT",
-  "keywords": ["tax", "accounting", "korea", "세무", "회계", "부가세", "원천세", "법인세"],
+  "keywords": [
+    "tax",
+    "accounting",
+    "korea",
+    "세무",
+    "회계",
+    "부가세",
+    "원천세",
+    "법인세"
+  ],
   "repository": "https://github.com/vescape-ai/korean-finance-plugin"
 }
