@@ -399,4 +399,3 @@ claude mcp add -s user korean-law -e LAW_OC=<본인OC> -- node "<홈 폴더 절�
 ## 라이선스
 
 MIT
-tamper
