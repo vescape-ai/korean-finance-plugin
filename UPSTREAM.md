@@ -6,7 +6,7 @@
 
 - 저장소: https://github.com/hany202507/finance-ai-skills
 - 라이선스: MIT, © 2026 박상정 (Hany) (`upstream/finance-ai-skills/LICENSE`)
-- 기준 커밋: `c1d597f8a23337f6d2e112453a37537e6b96fb3b` (2026-12-03 06:46 KST, v0.34.2)
+- 기준 커밋: `ca1d4aab9468171072ad215a189f8176b6f29ee9` (2026-12-03 06:46 KST, v0.34.2)
 - SHA 파일: `upstream/SHA` (위 커밋과 같아야 한다)
 - 원본의 스킬은 27개다. 이 플러그인 어댑터는 그중 9개만 담는다(아래). 나머지(감사 스킬, 창업감면, 양도소득세 등)는 upstream 복사본에만 있다.
 
