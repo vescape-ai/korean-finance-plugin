@@ -8,7 +8,7 @@ description: >-
 
 # 리스회계 (어댑터)
 
-원본: finance-ai-skills `skills/리스회계/` (MIT, 기준 커밋 57297d1). 회계 모델은 `reference/회계모델.md`, 원본 SKILL은 `references/upstream-SKILL.md`에 있다.
+원본: finance-ai-skills `skills/리스회계/` (MIT, 기준 커밋 3c2feee). 회계 모델은 `reference/회계모델.md`, 원본 SKILL은 `references/upstream-SKILL.md`에 있다.
 
 ## 이 어댑터가 우선하는 규칙
 - `ADAPTER.md`를 따른다. 기준서 문단 판단은 `회계기준검토` 스킬과 같고, 외감법 등 법령은 법제처 MCP로 확인한다.
