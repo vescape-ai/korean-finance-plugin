@@ -44,6 +44,29 @@
 
 이 플러그인에는 `mcp.json`이 없다. TaxDoctor를 여기에 중복으로 넣지 않기 때문이다.
 
+## 설치 (Claude Code · Codex CLI)
+
+### Claude Code
+
+```text
+/plugin marketplace add vescape-ai/korean-finance-plugin
+/plugin install korean-finance@korean-finance-plugin
+```
+
+```bash
+claude plugin marketplace add vescape-ai/korean-finance-plugin
+claude plugin install korean-finance@korean-finance-plugin
+```
+
+### Codex CLI
+
+```bash
+codex plugin marketplace add vescape-ai/korean-finance-plugin
+codex plugin add korean-finance@korean-finance-plugin
+```
+
+Codex CLI 안에서 `/plugins`로 설치할 수도 있으며, 설치 후 새 세션을 시작한다. 스킬 전용 플러그인이므로 그대로 동작하며, 세법 원문 조회가 필요하면 `korean-tax-plugin`을 함께 설치한다.
+
 ## 공통 규칙 (자세한 것은 `plugins/korean-finance/ADAPTER.md`)
 
 - 원본의 「TaxDoctor 가입」, 로컬 korean-law, `LAW_OC`, `mcp.gomdori.app` 안내는 따르지 않는다.

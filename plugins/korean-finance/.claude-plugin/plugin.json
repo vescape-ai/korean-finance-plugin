@@ -1,0 +1,20 @@
+{
+  "name": "korean-finance",
+  "displayName": "한국 세무·회계 (박상정 finance-ai-skills wrap)",
+  "description": "박상정(Hany) 님의 finance-ai-skills를 감싼(wrap) 플러그인. 원본 9개 스킬을 고치지 않고 Cursor·Grok Bot용 어댑터만 얹었다. 세법 쟁점 회신, 법령·회계기준 검토, 부가세 신고서·매입매출장 검토, 급여대장·원천세, 중소기업 특별세액감면, 리스회계, 법인세 세율 참고. 원본: github.com/hany202507/finance-ai-skills (MIT © 2026 박상정)",
+  "author": {
+    "name": "박상정 (Hany) — 원작, Vescape — wrap"
+  },
+  "repository": "https://github.com/vescape-ai/korean-finance-plugin",
+  "license": "MIT",
+  "keywords": [
+    "tax",
+    "accounting",
+    "korea",
+    "세무",
+    "회계",
+    "부가세",
+    "원천세",
+    "법인세"
+  ]
+}
